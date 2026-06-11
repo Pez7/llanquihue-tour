@@ -21,7 +21,7 @@ El proyecto fue desarrollado a partir de un caso contextualizado, abordando prob
 📁 src/
 ├── ui/         # Clase principal con el método main
 ├── model/      # Clases de dominio (Servicio)
-├── data/       # Clase donde se leen el archivo
+├── data/       # Clase donde se lee el archivo de texto
 
 ⚙️ Instrucciones para clonar y ejecutar el proyecto 
 Clona el repositorio desde GitHub:
